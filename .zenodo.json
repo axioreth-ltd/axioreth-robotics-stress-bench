@@ -1,0 +1,28 @@
+{
+  "title": "AXIORETH Robotics Generalization-Stress Benchmark Suite (v1.0.0)",
+  "upload_type": "software",
+  "description": "Reproducible CPU-first robotics fault and anomaly-detection generalization-stress benchmark suite evaluating OOD noise, sensor dropout, thermal/calibration drift, and payload shifts with 95% bootstrap confidence intervals, CPU energy telemetry, and deterministic SHA-256 Merkle evidence manifests. Built by AXIORETH LTD.",
+  "creators": [
+    {
+      "name": "Razzaq, Bilal",
+      "affiliation": "AXIORETH LTD (UK Co. No. 17652441)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "robotics",
+    "anomaly detection",
+    "generalization stress",
+    "UR5e",
+    "CPU efficiency",
+    "reproducible benchmarks",
+    "SHA-256 audit"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/axioreth-ltd/axioreth-robotics-stress-bench",
+      "scheme": "url"
+    }
+  ]
+}

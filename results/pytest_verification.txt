@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /workspace/axioreth/research-grants-11-industries/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/axioreth/research-grants-11-industries/repos/axioreth-robotics-stress-bench
+collecting ... collected 1 item
+
+tests/test_robotics_bench.py::test_benchmark_and_merkle_verification PASSED [100%]
+
+============================== 1 passed in 16.71s ==============================

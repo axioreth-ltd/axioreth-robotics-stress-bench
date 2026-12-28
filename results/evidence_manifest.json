@@ -1,0 +1,242 @@
+{
+  "schema": "axioreth.merkle.manifest.v1",
+  "issuer": "AXIORETH LTD (UK Co. No. 17652441)",
+  "metadata": {
+    "benchmark": "AXIORETH Robotics Generalization-Stress Benchmark Suite v1.0.0",
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "bootstrap_resamples": 1000,
+    "energy_model": "CPU process_time() * 15.0W single-core TDP proxy (CPU-only, $0 GPU)",
+    "public_data_attribution": "Includes real public UR5e collaborative robot sample windows as independent public research data; no institutional partnership implied."
+  },
+  "leaf_count": 45,
+  "merkle_root": "30d318e6e0b37b4ed9c1177a0cf8c509bd472cbd5309fd5b7fee54c832afd3b4",
+  "leaves": [
+    {
+      "index": 0,
+      "record_id": "6dof_clean_AxiorethPublicRobustResidual",
+      "sha256": "dae95c1461b202e32607ad45430a005ca676fd993b45e2ec453a25a0c79a2bda"
+    },
+    {
+      "index": 1,
+      "record_id": "6dof_clean_IsolationForest",
+      "sha256": "ccbce0c610172afdfaade511b66c34d7fe26696a0f62dcdb74b641eae14de0fc"
+    },
+    {
+      "index": 2,
+      "record_id": "6dof_clean_LocalOutlierFactor",
+      "sha256": "d654947c5766db3b9228c9b7a973cbdca3e247a291eeaea11ddeda6ba5926021"
+    },
+    {
+      "index": 3,
+      "record_id": "6dof_clean_OneClassSVM",
+      "sha256": "e1f283861b42b6f8e76487c97d1a5c68d666a83f81c7c3b4035215335a7a2d76"
+    },
+    {
+      "index": 4,
+      "record_id": "6dof_clean_PCA-Reconstruction",
+      "sha256": "1e085c852a70c4444d921da07cd28001fb83f9c6151c19d60d7e895262b694ee"
+    },
+    {
+      "index": 5,
+      "record_id": "6dof_ood_noise_AxiorethPublicRobustResidual",
+      "sha256": "095a187446c0e0925d6392439ce327403f104d4e83c14950a734a8c6683a21a7"
+    },
+    {
+      "index": 6,
+      "record_id": "6dof_ood_noise_IsolationForest",
+      "sha256": "145c05f54021e44d792ebea7434eed91ed203b8ead95aaccf3f758bc7b2da5de"
+    },
+    {
+      "index": 7,
+      "record_id": "6dof_ood_noise_LocalOutlierFactor",
+      "sha256": "56b0453543e383a95a7a53d14cb789cb8e968466ea47fcbd3a12a4e45e3f389c"
+    },
+    {
+      "index": 8,
+      "record_id": "6dof_ood_noise_OneClassSVM",
+      "sha256": "b6f0ab6ca1459b75e254051995377eb1f2ef5be6b218c626d9383173de86c2d3"
+    },
+    {
+      "index": 9,
+      "record_id": "6dof_ood_noise_PCA-Reconstruction",
+      "sha256": "285f0e6b6bc8741167217d5772e98389783f0f7de25901ac6ba73501dc4455a3"
+    },
+    {
+      "index": 10,
+      "record_id": "6dof_sensor_dropout_20pct_AxiorethPublicRobustResidual",
+      "sha256": "7a187df84fb21f0f16c1185c1b672fdec75ea2c6fc9d81d2501a5f4e1a37b5e2"
+    },
+    {
+      "index": 11,
+      "record_id": "6dof_sensor_dropout_20pct_IsolationForest",
+      "sha256": "45f1776fd7f4a6814e18310bcc62185edbeca1e4082534073a8c731fc2c2c054"
+    },
+    {
+      "index": 12,
+      "record_id": "6dof_sensor_dropout_20pct_LocalOutlierFactor",
+      "sha256": "7ce49256acccd8e8a3c03ac96bd9bd2f931bc0fd1ef4520a532e85073207cc93"
+    },
+    {
+      "index": 13,
+      "record_id": "6dof_sensor_dropout_20pct_OneClassSVM",
+      "sha256": "3c0689f28b84505cfe65b9415241b286adcae497150740a0ada69aefc6e2a328"
+    },
+    {
+      "index": 14,
+      "record_id": "6dof_sensor_dropout_20pct_PCA-Reconstruction",
+      "sha256": "21d194499c1eaee6d6e6290deb7ea2c4c3382748051f935a17c613c0f0c9d7b3"
+    },
+    {
+      "index": 15,
+      "record_id": "6dof_thermal_drift_AxiorethPublicRobustResidual",
+      "sha256": "c2f743aac4db49c0f5cd8e1dab359196c71685dab6555f3fc9961f414b230386"
+    },
+    {
+      "index": 16,
+      "record_id": "6dof_thermal_drift_IsolationForest",
+      "sha256": "74746505e0660167ad711d5ab757173a8e0c082d6ef102a6a8130057fc6a9945"
+    },
+    {
+      "index": 17,
+      "record_id": "6dof_thermal_drift_LocalOutlierFactor",
+      "sha256": "32a3691c3335e1518eb3e3272fb57aa97a8ddbff68a76914a3c44c161ad53d35"
+    },
+    {
+      "index": 18,
+      "record_id": "6dof_thermal_drift_OneClassSVM",
+      "sha256": "487735a04c7492ab446f69d71adb595b84b33304f1acf2d76f6e384bfc539ed8"
+    },
+    {
+      "index": 19,
+      "record_id": "6dof_thermal_drift_PCA-Reconstruction",
+      "sha256": "c23d6894cb4b08b540790daf95f190d4d5f06f5fd1cb1d43a3d1faa6f32401bf"
+    },
+    {
+      "index": 20,
+      "record_id": "6dof_combined_severe_AxiorethPublicRobustResidual",
+      "sha256": "19e7136220b47e039ed2015a19ec0cc997b65a45f45bcf5aedda4933ce182f33"
+    },
+    {
+      "index": 21,
+      "record_id": "6dof_combined_severe_IsolationForest",
+      "sha256": "65336ed488da743f8e06a77d21c519281fa7eb50fe89f48c6a605df9866d5d8e"
+    },
+    {
+      "index": 22,
+      "record_id": "6dof_combined_severe_LocalOutlierFactor",
+      "sha256": "968fbaeca390e232d93487f104e533e0c2ba0b2fc4d5493e4f1439eea96f10ed"
+    },
+    {
+      "index": 23,
+      "record_id": "6dof_combined_severe_OneClassSVM",
+      "sha256": "b5d02eb706878cf6bb0cfc87f67baa41d36361822f2dd6e82cc26c4dc9f99853"
+    },
+    {
+      "index": 24,
+      "record_id": "6dof_combined_severe_PCA-Reconstruction",
+      "sha256": "7c01687afc5b679e8c982f2a7528ee17fa7efbfb0c9ff589223f36f9727df2f5"
+    },
+    {
+      "index": 25,
+      "record_id": "ur5e_clean_AxiorethPublicRobustResidual",
+      "sha256": "5d197d51e03ffadded79c9b7f70874f5ecd755998cd17cda24733544fc2443ac"
+    },
+    {
+      "index": 26,
+      "record_id": "ur5e_clean_IsolationForest",
+      "sha256": "2fe0c13ed68bdc1327583597cf972f1f64118bb59cf7eb8bc40f0a79043e5a59"
+    },
+    {
+      "index": 27,
+      "record_id": "ur5e_clean_LocalOutlierFactor",
+      "sha256": "30651f11081e04d54435ec060db35b5d355ff4480b8df1dfeafe4b01665c4b14"
+    },
+    {
+      "index": 28,
+      "record_id": "ur5e_clean_OneClassSVM",
+      "sha256": "09652988a237252ed7561ccfa602851f91a949bec8ad8fe87660c83720a76a4e"
+    },
+    {
+      "index": 29,
+      "record_id": "ur5e_clean_PCA-Reconstruction",
+      "sha256": "2fbf8e20b31b58fc84428d0e04e99086c2743a1c306b1eea5c949e5aca18a712"
+    },
+    {
+      "index": 30,
+      "record_id": "ur5e_ood_noise_AxiorethPublicRobustResidual",
+      "sha256": "fc6acb9eb75dd5f0e3b79d1a93c3524985302dc22af6f99f367672ce0213eb9a"
+    },
+    {
+      "index": 31,
+      "record_id": "ur5e_ood_noise_IsolationForest",
+      "sha256": "ead59288cb954611916d1ed052e6285942c59db03b890dbacf1d654a4f144b4e"
+    },
+    {
+      "index": 32,
+      "record_id": "ur5e_ood_noise_LocalOutlierFactor",
+      "sha256": "91a8e2f4ddd75198230a4fcc6e8c64e8742774d87e07b2c492ebe482cd932292"
+    },
+    {
+      "index": 33,
+      "record_id": "ur5e_ood_noise_OneClassSVM",
+      "sha256": "7eb09626d39cea9535cc93e484d963595f5d116a4e6543aab9487892279459ac"
+    },
+    {
+      "index": 34,
+      "record_id": "ur5e_ood_noise_PCA-Reconstruction",
+      "sha256": "485755b213c4a2ec64519e7a88bdd8ee6eaba6c147eb77a33c60da02634ea4c8"
+    },
+    {
+      "index": 35,
+      "record_id": "ur5e_sensor_dropout_20pct_AxiorethPublicRobustResidual",
+      "sha256": "8c12b5edd4b90ea0c50d8e8d0b81539e26b9ac5171a92139f5c76996b6e5903a"
+    },
+    {
+      "index": 36,
+      "record_id": "ur5e_sensor_dropout_20pct_IsolationForest",
+      "sha256": "18f82ba76df6457e99da5fdc8053657802ac01a8bc07d9db464bdb0f023c2321"
+    },
+    {
+      "index": 37,
+      "record_id": "ur5e_sensor_dropout_20pct_LocalOutlierFactor",
+      "sha256": "1d5c6429976b078942b921d29845afe3ddea4fab5d6525b05e5486b76409f8bb"
+    },
+    {
+      "index": 38,
+      "record_id": "ur5e_sensor_dropout_20pct_OneClassSVM",
+      "sha256": "74d6fe39de2519c6de0ed73c1396a6a6cca6dec1a7cf8336b9296dbd19873637"
+    },
+    {
+      "index": 39,
+      "record_id": "ur5e_sensor_dropout_20pct_PCA-Reconstruction",
+      "sha256": "0e8faa5caf194b849df44abac483a0d41c939cd8c751e363fb5476b72793071e"
+    },
+    {
+      "index": 40,
+      "record_id": "ur5e_combined_severe_AxiorethPublicRobustResidual",
+      "sha256": "65876ed28ebd022dad8785b98397e55717767ee83a82c1dc5b34644c5bd8899e"
+    },
+    {
+      "index": 41,
+      "record_id": "ur5e_combined_severe_IsolationForest",
+      "sha256": "1ac4ddb4e2e0a45e93b27f45e19a4296a26b95d4a87c8aacc9895980e5dfd4d0"
+    },
+    {
+      "index": 42,
+      "record_id": "ur5e_combined_severe_LocalOutlierFactor",
+      "sha256": "aa78bd3b140002e55368242223ee82570114bb9ed0f9c7ee65dd572d0b7eb729"
+    },
+    {
+      "index": 43,
+      "record_id": "ur5e_combined_severe_OneClassSVM",
+      "sha256": "fb1fd1be0da05f5269f4fe2c064622bf958175f121178190eaf0ce71b606884f"
+    },
+    {
+      "index": 44,
+      "record_id": "ur5e_combined_severe_PCA-Reconstruction",
+      "sha256": "a206ac0af6d88fd7603de9317fa8f0fe80ce5c5b715ee2eff5757e75423cec91"
+    }
+  ],
+  "manifest_sha256": "332f7c14aacfc98edc07c1e00773b1cfd3c845b54a01094cb2782682b4c20328"
+}
