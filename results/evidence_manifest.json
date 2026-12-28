@@ -2,241 +2,287 @@
   "schema": "axioreth.merkle.manifest.v1",
   "issuer": "AXIORETH LTD (UK Co. No. 17652441)",
   "metadata": {
-    "benchmark": "AXIORETH Robotics Generalization-Stress Benchmark Suite v1.0.0",
+    "benchmark": "AXIORETH Robotics Generalization-Stress Benchmark Suite v2.0.0",
     "python": "3.12.16",
     "machine": "x86_64",
     "bootstrap_resamples": 1000,
+    "conformal_method": "Split Conformal + Online Adaptive Conformal Inference (ACI, alpha=0.05, gamma=0.02)",
     "energy_model": "CPU process_time() * 15.0W single-core TDP proxy (CPU-only, $0 GPU)",
     "public_data_attribution": "Includes real public UR5e collaborative robot sample windows as independent public research data; no institutional partnership implied."
   },
-  "leaf_count": 45,
-  "merkle_root": "30d318e6e0b37b4ed9c1177a0cf8c509bd472cbd5309fd5b7fee54c832afd3b4",
+  "leaf_count": 54,
+  "merkle_root": "4d39b670ee7cb22e2066c1a4b574b989cb2e427a5c97371dd17db12370899e21",
   "leaves": [
     {
       "index": 0,
-      "record_id": "6dof_clean_AxiorethPublicRobustResidual",
-      "sha256": "dae95c1461b202e32607ad45430a005ca676fd993b45e2ec453a25a0c79a2bda"
+      "record_id": "6dof_clean_AxiorethKalmanEIV",
+      "sha256": "cbc7a3b2873623aceb0eb77fa3575ffe64351c105b10dc2e58ec49eed99c0ccd"
     },
     {
       "index": 1,
-      "record_id": "6dof_clean_IsolationForest",
-      "sha256": "ccbce0c610172afdfaade511b66c34d7fe26696a0f62dcdb74b641eae14de0fc"
+      "record_id": "6dof_clean_AxiorethPublicRobustResidual",
+      "sha256": "a9b4281f074bf8e436ae7b63553a4ecdbebe30e663e43ab386bed66d9263dcb9"
     },
     {
       "index": 2,
-      "record_id": "6dof_clean_LocalOutlierFactor",
-      "sha256": "d654947c5766db3b9228c9b7a973cbdca3e247a291eeaea11ddeda6ba5926021"
+      "record_id": "6dof_clean_IsolationForest",
+      "sha256": "222bbe332ad0c047e27500d6281e1a0a029912fb13c73b7b107fb3de57b026b8"
     },
     {
       "index": 3,
-      "record_id": "6dof_clean_OneClassSVM",
-      "sha256": "e1f283861b42b6f8e76487c97d1a5c68d666a83f81c7c3b4035215335a7a2d76"
+      "record_id": "6dof_clean_LocalOutlierFactor",
+      "sha256": "1ffec4c90e30f5a9bca617efa69abd182cebdd763198f871ca112c046132b650"
     },
     {
       "index": 4,
-      "record_id": "6dof_clean_PCA-Reconstruction",
-      "sha256": "1e085c852a70c4444d921da07cd28001fb83f9c6151c19d60d7e895262b694ee"
+      "record_id": "6dof_clean_OneClassSVM",
+      "sha256": "cdb7eb8ef13fd4ef44d650c5f61b22880efa79702e1ee982f726418e89fa7a08"
     },
     {
       "index": 5,
-      "record_id": "6dof_ood_noise_AxiorethPublicRobustResidual",
-      "sha256": "095a187446c0e0925d6392439ce327403f104d4e83c14950a734a8c6683a21a7"
+      "record_id": "6dof_clean_PCA-Reconstruction",
+      "sha256": "109338e388a9ada96a60c6a16d9adafdec7c7f3ca03b3c7994308ab131ac9fa0"
     },
     {
       "index": 6,
-      "record_id": "6dof_ood_noise_IsolationForest",
-      "sha256": "145c05f54021e44d792ebea7434eed91ed203b8ead95aaccf3f758bc7b2da5de"
+      "record_id": "6dof_ood_noise_AxiorethKalmanEIV",
+      "sha256": "0d1da5257af5e06ec4d40b792df800471a8bd66b99ea7b1bc46f2c66c6a662cc"
     },
     {
       "index": 7,
-      "record_id": "6dof_ood_noise_LocalOutlierFactor",
-      "sha256": "56b0453543e383a95a7a53d14cb789cb8e968466ea47fcbd3a12a4e45e3f389c"
+      "record_id": "6dof_ood_noise_AxiorethPublicRobustResidual",
+      "sha256": "e8b18331678e825aa32e9d20d71eb4624999a77f97997d79158babe7e5fdf1cc"
     },
     {
       "index": 8,
-      "record_id": "6dof_ood_noise_OneClassSVM",
-      "sha256": "b6f0ab6ca1459b75e254051995377eb1f2ef5be6b218c626d9383173de86c2d3"
+      "record_id": "6dof_ood_noise_IsolationForest",
+      "sha256": "da7ff743ce88dcaaffdd0484e2df84f75034afcf0d4f5493ba4a3fc6f2c43aa8"
     },
     {
       "index": 9,
-      "record_id": "6dof_ood_noise_PCA-Reconstruction",
-      "sha256": "285f0e6b6bc8741167217d5772e98389783f0f7de25901ac6ba73501dc4455a3"
+      "record_id": "6dof_ood_noise_LocalOutlierFactor",
+      "sha256": "718aad5e110121509027bad501e502e39532f2cb9ad3cc024889036a31121c49"
     },
     {
       "index": 10,
-      "record_id": "6dof_sensor_dropout_20pct_AxiorethPublicRobustResidual",
-      "sha256": "7a187df84fb21f0f16c1185c1b672fdec75ea2c6fc9d81d2501a5f4e1a37b5e2"
+      "record_id": "6dof_ood_noise_OneClassSVM",
+      "sha256": "c22956f0d3056e0bc15b214d68eae6108a8b2becd6b4861933644dfd077da60f"
     },
     {
       "index": 11,
-      "record_id": "6dof_sensor_dropout_20pct_IsolationForest",
-      "sha256": "45f1776fd7f4a6814e18310bcc62185edbeca1e4082534073a8c731fc2c2c054"
+      "record_id": "6dof_ood_noise_PCA-Reconstruction",
+      "sha256": "dc624c42ccb200bf1673daa05b1a243ea2ab7fa2565504f90cece2eb5d05a895"
     },
     {
       "index": 12,
-      "record_id": "6dof_sensor_dropout_20pct_LocalOutlierFactor",
-      "sha256": "7ce49256acccd8e8a3c03ac96bd9bd2f931bc0fd1ef4520a532e85073207cc93"
+      "record_id": "6dof_sensor_dropout_20pct_AxiorethKalmanEIV",
+      "sha256": "c3716308fd70d71f8dc288218289dd917e991ecd16611bd69425b221290cd34b"
     },
     {
       "index": 13,
-      "record_id": "6dof_sensor_dropout_20pct_OneClassSVM",
-      "sha256": "3c0689f28b84505cfe65b9415241b286adcae497150740a0ada69aefc6e2a328"
+      "record_id": "6dof_sensor_dropout_20pct_AxiorethPublicRobustResidual",
+      "sha256": "53a41c74347f45a771abe308ca0d1ad1d7b4a6531b2638918b5d428b9dd304bc"
     },
     {
       "index": 14,
-      "record_id": "6dof_sensor_dropout_20pct_PCA-Reconstruction",
-      "sha256": "21d194499c1eaee6d6e6290deb7ea2c4c3382748051f935a17c613c0f0c9d7b3"
+      "record_id": "6dof_sensor_dropout_20pct_IsolationForest",
+      "sha256": "aa36dbd6a70b8facfaecc978f8ca3723bf00b25c89238de994a227323b30f765"
     },
     {
       "index": 15,
-      "record_id": "6dof_thermal_drift_AxiorethPublicRobustResidual",
-      "sha256": "c2f743aac4db49c0f5cd8e1dab359196c71685dab6555f3fc9961f414b230386"
+      "record_id": "6dof_sensor_dropout_20pct_LocalOutlierFactor",
+      "sha256": "74186c3bbc89ba9f41d6071b1ed2725fcc7dc88129bae9ccd04e197e2ce92a4b"
     },
     {
       "index": 16,
-      "record_id": "6dof_thermal_drift_IsolationForest",
-      "sha256": "74746505e0660167ad711d5ab757173a8e0c082d6ef102a6a8130057fc6a9945"
+      "record_id": "6dof_sensor_dropout_20pct_OneClassSVM",
+      "sha256": "83f1d5a76d1af8fcdd70de775717ddbb18b6c46f7c0f172233cf9ef3a47e4249"
     },
     {
       "index": 17,
-      "record_id": "6dof_thermal_drift_LocalOutlierFactor",
-      "sha256": "32a3691c3335e1518eb3e3272fb57aa97a8ddbff68a76914a3c44c161ad53d35"
+      "record_id": "6dof_sensor_dropout_20pct_PCA-Reconstruction",
+      "sha256": "28e839f2dbad97ec78793ae86d2e2fd96f4412c71be09164d8808cbf1c04b851"
     },
     {
       "index": 18,
-      "record_id": "6dof_thermal_drift_OneClassSVM",
-      "sha256": "487735a04c7492ab446f69d71adb595b84b33304f1acf2d76f6e384bfc539ed8"
+      "record_id": "6dof_thermal_drift_AxiorethKalmanEIV",
+      "sha256": "f56d2771256c714c30914824d9e0bda8cf10055e92176e0bfa93d018cb0884a9"
     },
     {
       "index": 19,
-      "record_id": "6dof_thermal_drift_PCA-Reconstruction",
-      "sha256": "c23d6894cb4b08b540790daf95f190d4d5f06f5fd1cb1d43a3d1faa6f32401bf"
+      "record_id": "6dof_thermal_drift_AxiorethPublicRobustResidual",
+      "sha256": "4dd199e008f083437248d35226809690dd78ea764a3dba4c4d2dfc107a26d588"
     },
     {
       "index": 20,
-      "record_id": "6dof_combined_severe_AxiorethPublicRobustResidual",
-      "sha256": "19e7136220b47e039ed2015a19ec0cc997b65a45f45bcf5aedda4933ce182f33"
+      "record_id": "6dof_thermal_drift_IsolationForest",
+      "sha256": "0e5a4cce2922148db32fb6c4584c221a4d461745bf9d3066b33ec55b5d406a7e"
     },
     {
       "index": 21,
-      "record_id": "6dof_combined_severe_IsolationForest",
-      "sha256": "65336ed488da743f8e06a77d21c519281fa7eb50fe89f48c6a605df9866d5d8e"
+      "record_id": "6dof_thermal_drift_LocalOutlierFactor",
+      "sha256": "dda586e026d60994dc043a4b34ab8b1d029a09f6c39882a538a1cbe6188b9e01"
     },
     {
       "index": 22,
-      "record_id": "6dof_combined_severe_LocalOutlierFactor",
-      "sha256": "968fbaeca390e232d93487f104e533e0c2ba0b2fc4d5493e4f1439eea96f10ed"
+      "record_id": "6dof_thermal_drift_OneClassSVM",
+      "sha256": "1fb1e890d91afa28326fde24e625f9f0b9e164d3d984d452d452088ce6c0ca24"
     },
     {
       "index": 23,
-      "record_id": "6dof_combined_severe_OneClassSVM",
-      "sha256": "b5d02eb706878cf6bb0cfc87f67baa41d36361822f2dd6e82cc26c4dc9f99853"
+      "record_id": "6dof_thermal_drift_PCA-Reconstruction",
+      "sha256": "22d708a5c1e7c2e56fb5d39f31b4e30db129d7051dc4dce6d45b882f6e3752cf"
     },
     {
       "index": 24,
-      "record_id": "6dof_combined_severe_PCA-Reconstruction",
-      "sha256": "7c01687afc5b679e8c982f2a7528ee17fa7efbfb0c9ff589223f36f9727df2f5"
+      "record_id": "6dof_combined_severe_AxiorethKalmanEIV",
+      "sha256": "a02f237f562617595b03881fc5dde41a6da2ec7c54866cd1ca31ae8dc79fc905"
     },
     {
       "index": 25,
-      "record_id": "ur5e_clean_AxiorethPublicRobustResidual",
-      "sha256": "5d197d51e03ffadded79c9b7f70874f5ecd755998cd17cda24733544fc2443ac"
+      "record_id": "6dof_combined_severe_AxiorethPublicRobustResidual",
+      "sha256": "ee44bf45f297b7f3b73a65957945d6c8a1faa6fc69ffafe3268d542520a429fb"
     },
     {
       "index": 26,
-      "record_id": "ur5e_clean_IsolationForest",
-      "sha256": "2fe0c13ed68bdc1327583597cf972f1f64118bb59cf7eb8bc40f0a79043e5a59"
+      "record_id": "6dof_combined_severe_IsolationForest",
+      "sha256": "655b6be9e347f9d098b2a76b78b3ce9687fe2bc8e43de01f6e1884eedb1a5a83"
     },
     {
       "index": 27,
-      "record_id": "ur5e_clean_LocalOutlierFactor",
-      "sha256": "30651f11081e04d54435ec060db35b5d355ff4480b8df1dfeafe4b01665c4b14"
+      "record_id": "6dof_combined_severe_LocalOutlierFactor",
+      "sha256": "15d803b3d5bc041e094684b3a95771457c10689d45db0f87d4b205400da8b15e"
     },
     {
       "index": 28,
-      "record_id": "ur5e_clean_OneClassSVM",
-      "sha256": "09652988a237252ed7561ccfa602851f91a949bec8ad8fe87660c83720a76a4e"
+      "record_id": "6dof_combined_severe_OneClassSVM",
+      "sha256": "75fd2972311017d50343432d65c907a17f817ebdf626e81938c411933fb81d07"
     },
     {
       "index": 29,
-      "record_id": "ur5e_clean_PCA-Reconstruction",
-      "sha256": "2fbf8e20b31b58fc84428d0e04e99086c2743a1c306b1eea5c949e5aca18a712"
+      "record_id": "6dof_combined_severe_PCA-Reconstruction",
+      "sha256": "f2e6a68cca9abb317299d61eb65c5d4ce773d055bf527b65c79a1bb145d28ae3"
     },
     {
       "index": 30,
-      "record_id": "ur5e_ood_noise_AxiorethPublicRobustResidual",
-      "sha256": "fc6acb9eb75dd5f0e3b79d1a93c3524985302dc22af6f99f367672ce0213eb9a"
+      "record_id": "ur5e_clean_AxiorethKalmanEIV",
+      "sha256": "8d76eb9ea09a5cf9693bbfd46f655e8958181f8c442558456ec200479874d6a5"
     },
     {
       "index": 31,
-      "record_id": "ur5e_ood_noise_IsolationForest",
-      "sha256": "ead59288cb954611916d1ed052e6285942c59db03b890dbacf1d654a4f144b4e"
+      "record_id": "ur5e_clean_AxiorethPublicRobustResidual",
+      "sha256": "109e7578d9b7724dce7af4c826c391ae3df6fc787ced82a41989c25ff03d59dd"
     },
     {
       "index": 32,
-      "record_id": "ur5e_ood_noise_LocalOutlierFactor",
-      "sha256": "91a8e2f4ddd75198230a4fcc6e8c64e8742774d87e07b2c492ebe482cd932292"
+      "record_id": "ur5e_clean_IsolationForest",
+      "sha256": "8cd156e39ca8edd6d2978f305a077d37c48018bc95a400fa4e0cd2262094e056"
     },
     {
       "index": 33,
-      "record_id": "ur5e_ood_noise_OneClassSVM",
-      "sha256": "7eb09626d39cea9535cc93e484d963595f5d116a4e6543aab9487892279459ac"
+      "record_id": "ur5e_clean_LocalOutlierFactor",
+      "sha256": "7430da3b76f112dc4cd16ed95f1060f23797c1af1052f9e004de381958574125"
     },
     {
       "index": 34,
-      "record_id": "ur5e_ood_noise_PCA-Reconstruction",
-      "sha256": "485755b213c4a2ec64519e7a88bdd8ee6eaba6c147eb77a33c60da02634ea4c8"
+      "record_id": "ur5e_clean_OneClassSVM",
+      "sha256": "eb6327a0941f5caea7e0333d6912bebd5ea0944f8e3cb658ef22b80394542b0b"
     },
     {
       "index": 35,
-      "record_id": "ur5e_sensor_dropout_20pct_AxiorethPublicRobustResidual",
-      "sha256": "8c12b5edd4b90ea0c50d8e8d0b81539e26b9ac5171a92139f5c76996b6e5903a"
+      "record_id": "ur5e_clean_PCA-Reconstruction",
+      "sha256": "5f3088987a44bdc9176cc4639dbbc004b1948469f15f9e3eb5467008b8f010dd"
     },
     {
       "index": 36,
-      "record_id": "ur5e_sensor_dropout_20pct_IsolationForest",
-      "sha256": "18f82ba76df6457e99da5fdc8053657802ac01a8bc07d9db464bdb0f023c2321"
+      "record_id": "ur5e_ood_noise_AxiorethKalmanEIV",
+      "sha256": "697f4e98082eb74a29709b63c8af2d46d2627c7cb28ab80d659d40a50bc1fb92"
     },
     {
       "index": 37,
-      "record_id": "ur5e_sensor_dropout_20pct_LocalOutlierFactor",
-      "sha256": "1d5c6429976b078942b921d29845afe3ddea4fab5d6525b05e5486b76409f8bb"
+      "record_id": "ur5e_ood_noise_AxiorethPublicRobustResidual",
+      "sha256": "de935c7419ed677557edc8e7763e8253833e0b6bb4daa0fe95246fad6e52ddb4"
     },
     {
       "index": 38,
-      "record_id": "ur5e_sensor_dropout_20pct_OneClassSVM",
-      "sha256": "74d6fe39de2519c6de0ed73c1396a6a6cca6dec1a7cf8336b9296dbd19873637"
+      "record_id": "ur5e_ood_noise_IsolationForest",
+      "sha256": "d532d4046b5c6f531147251fca9729e0c3069cd3c8426432dddbd39e3f851d77"
     },
     {
       "index": 39,
-      "record_id": "ur5e_sensor_dropout_20pct_PCA-Reconstruction",
-      "sha256": "0e8faa5caf194b849df44abac483a0d41c939cd8c751e363fb5476b72793071e"
+      "record_id": "ur5e_ood_noise_LocalOutlierFactor",
+      "sha256": "6ad7bad2cad0ab8855083eb61eb53c30dec6eca8a1d0b411054a1dfa4334eab5"
     },
     {
       "index": 40,
-      "record_id": "ur5e_combined_severe_AxiorethPublicRobustResidual",
-      "sha256": "65876ed28ebd022dad8785b98397e55717767ee83a82c1dc5b34644c5bd8899e"
+      "record_id": "ur5e_ood_noise_OneClassSVM",
+      "sha256": "7f19ed4582e461613e85c8e309ea89b4f1646229be6dc63481dfe8ce10ab985c"
     },
     {
       "index": 41,
-      "record_id": "ur5e_combined_severe_IsolationForest",
-      "sha256": "1ac4ddb4e2e0a45e93b27f45e19a4296a26b95d4a87c8aacc9895980e5dfd4d0"
+      "record_id": "ur5e_ood_noise_PCA-Reconstruction",
+      "sha256": "0aadacb61f2e81e18d2dc894cb2c8a968ee2c726fdcde986d372ec2c32ba476b"
     },
     {
       "index": 42,
-      "record_id": "ur5e_combined_severe_LocalOutlierFactor",
-      "sha256": "aa78bd3b140002e55368242223ee82570114bb9ed0f9c7ee65dd572d0b7eb729"
+      "record_id": "ur5e_sensor_dropout_20pct_AxiorethKalmanEIV",
+      "sha256": "ea09e82e6ff4c634ad2218725cb1fef08d9e99f3255739e8f1171a0ace78950b"
     },
     {
       "index": 43,
-      "record_id": "ur5e_combined_severe_OneClassSVM",
-      "sha256": "fb1fd1be0da05f5269f4fe2c064622bf958175f121178190eaf0ce71b606884f"
+      "record_id": "ur5e_sensor_dropout_20pct_AxiorethPublicRobustResidual",
+      "sha256": "0073f957cd68fa4df4f5bdd2e6d5777ac0e092afb2d2f00dc73b3a060d7b658f"
     },
     {
       "index": 44,
+      "record_id": "ur5e_sensor_dropout_20pct_IsolationForest",
+      "sha256": "461933e698a98906c7f02303667c0e6e87f67d827e934823825d9d899448c506"
+    },
+    {
+      "index": 45,
+      "record_id": "ur5e_sensor_dropout_20pct_LocalOutlierFactor",
+      "sha256": "a7a39c53b97dbcb50adffc194730f7ebe5dc2facb396267bb60b88e9f0d3d94b"
+    },
+    {
+      "index": 46,
+      "record_id": "ur5e_sensor_dropout_20pct_OneClassSVM",
+      "sha256": "95f99ac3fb023890a409aca1c2e1a0c12a4c20b6c5afb703fa2f8e49dfa41bb6"
+    },
+    {
+      "index": 47,
+      "record_id": "ur5e_sensor_dropout_20pct_PCA-Reconstruction",
+      "sha256": "c1c740e71c672b0ac1092226395ab204dbbe0bb92fb514c051ec5b228671f35a"
+    },
+    {
+      "index": 48,
+      "record_id": "ur5e_combined_severe_AxiorethKalmanEIV",
+      "sha256": "1fdf8c12faa0cc092ba3dbc15bf95d9445a99bde4aea3cc6c9149f84caed4a5d"
+    },
+    {
+      "index": 49,
+      "record_id": "ur5e_combined_severe_AxiorethPublicRobustResidual",
+      "sha256": "55258a6ce9f0ad7e48604ae2b9b0ce5f66c08eb9d9bbd1615b48f79120e04853"
+    },
+    {
+      "index": 50,
+      "record_id": "ur5e_combined_severe_IsolationForest",
+      "sha256": "af2dc4f8bd2ee3935d84fcce4e4f49ad565649df9ad65166ed95167e876d928c"
+    },
+    {
+      "index": 51,
+      "record_id": "ur5e_combined_severe_LocalOutlierFactor",
+      "sha256": "fbceba916516bf7dfe09a9be1add3b0504a7da70f40f1bbdb4d7b0f6b49d726a"
+    },
+    {
+      "index": 52,
+      "record_id": "ur5e_combined_severe_OneClassSVM",
+      "sha256": "4091a8f41fbf34ba978bd9cd2b2e4783233c4ac5942878cd2bdd8eca8f4df79f"
+    },
+    {
+      "index": 53,
       "record_id": "ur5e_combined_severe_PCA-Reconstruction",
-      "sha256": "a206ac0af6d88fd7603de9317fa8f0fe80ce5c5b715ee2eff5757e75423cec91"
+      "sha256": "f7edab9614dc100cf32be901edc0e4408045d19d968b0abd9a91258374ecbb6e"
     }
   ],
-  "manifest_sha256": "332f7c14aacfc98edc07c1e00773b1cfd3c845b54a01094cb2782682b4c20328"
+  "manifest_sha256": "3307179981ac892bbf040c20357164a4bda8349f216e9a73df3bac38fe3779ed"
 }
