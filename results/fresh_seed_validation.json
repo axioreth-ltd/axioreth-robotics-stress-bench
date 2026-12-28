@@ -1,0 +1,163 @@
+{
+  "data_origin": "SIMULATED_6DOF_COUPLED_DYNAMICS",
+  "fresh_seeds": [
+    101,
+    202,
+    303
+  ],
+  "hyperparameters_frozen": true,
+  "threshold_protocol": "Strictly unsupervised split-conformal quantile q_{0.95} on held-out normal calibration data (ZERO test-label sweeping)",
+  "aci_disclosure": "Unlabeled Online ACI controls total flag rate ~ alpha; under non-zero fault prevalence pi, exact normal-FPR control requires human-in-the-loop label verification.",
+  "results": {
+    "clean": {
+      "AxiorethKalmanEIV": {
+        "pr_auc_mean": 0.9845,
+        "pr_auc_std": 0.0103,
+        "roc_auc_mean": 0.9956,
+        "cal_f1_alpha05_mean": 0.9288,
+        "latency_us_win": 19.39
+      },
+      "AxiorethPublicRobustResidual": {
+        "pr_auc_mean": 0.9902,
+        "pr_auc_std": 0.0071,
+        "roc_auc_mean": 0.9966,
+        "cal_f1_alpha05_mean": 0.9487,
+        "latency_us_win": 5.13
+      },
+      "OneClassSVM": {
+        "pr_auc_mean": 0.4704,
+        "pr_auc_std": 0.0705,
+        "roc_auc_mean": 0.8158,
+        "cal_f1_alpha05_mean": 0.1731,
+        "latency_us_win": 5.9
+      },
+      "IsolationForest": {
+        "pr_auc_mean": 0.2979,
+        "pr_auc_std": 0.0104,
+        "roc_auc_mean": 0.7081,
+        "cal_f1_alpha05_mean": 0.0786,
+        "latency_us_win": 13.88
+      }
+    },
+    "thermal_drift": {
+      "AxiorethKalmanEIV": {
+        "pr_auc_mean": 0.9839,
+        "pr_auc_std": 0.0102,
+        "roc_auc_mean": 0.9955,
+        "cal_f1_alpha05_mean": 0.9322,
+        "latency_us_win": 15.51
+      },
+      "AxiorethPublicRobustResidual": {
+        "pr_auc_mean": 0.9899,
+        "pr_auc_std": 0.0068,
+        "roc_auc_mean": 0.9965,
+        "cal_f1_alpha05_mean": 0.9497,
+        "latency_us_win": 3.84
+      },
+      "OneClassSVM": {
+        "pr_auc_mean": 0.4304,
+        "pr_auc_std": 0.0524,
+        "roc_auc_mean": 0.802,
+        "cal_f1_alpha05_mean": 0.1886,
+        "latency_us_win": 4.34
+      },
+      "IsolationForest": {
+        "pr_auc_mean": 0.2687,
+        "pr_auc_std": 0.0071,
+        "roc_auc_mean": 0.6933,
+        "cal_f1_alpha05_mean": 0.0754,
+        "latency_us_win": 12.82
+      }
+    },
+    "sensor_dropout_20pct": {
+      "AxiorethKalmanEIV": {
+        "pr_auc_mean": 0.854,
+        "pr_auc_std": 0.0438,
+        "roc_auc_mean": 0.9693,
+        "cal_f1_alpha05_mean": 0.7605,
+        "latency_us_win": 15.94
+      },
+      "AxiorethPublicRobustResidual": {
+        "pr_auc_mean": 0.7843,
+        "pr_auc_std": 0.0172,
+        "roc_auc_mean": 0.9518,
+        "cal_f1_alpha05_mean": 0.474,
+        "latency_us_win": 3.79
+      },
+      "OneClassSVM": {
+        "pr_auc_mean": 0.4782,
+        "pr_auc_std": 0.0762,
+        "roc_auc_mean": 0.8081,
+        "cal_f1_alpha05_mean": 0.1145,
+        "latency_us_win": 4.52
+      },
+      "IsolationForest": {
+        "pr_auc_mean": 0.3023,
+        "pr_auc_std": 0.0122,
+        "roc_auc_mean": 0.7049,
+        "cal_f1_alpha05_mean": 0.035,
+        "latency_us_win": 12.9
+      }
+    },
+    "ood_noise": {
+      "AxiorethKalmanEIV": {
+        "pr_auc_mean": 0.8683,
+        "pr_auc_std": 0.0876,
+        "roc_auc_mean": 0.9808,
+        "cal_f1_alpha05_mean": 0.8423,
+        "latency_us_win": 15.41
+      },
+      "AxiorethPublicRobustResidual": {
+        "pr_auc_mean": 0.3446,
+        "pr_auc_std": 0.0024,
+        "roc_auc_mean": 0.8507,
+        "cal_f1_alpha05_mean": 0.5498,
+        "latency_us_win": 3.84
+      },
+      "OneClassSVM": {
+        "pr_auc_mean": 0.2579,
+        "pr_auc_std": 0.0105,
+        "roc_auc_mean": 0.7244,
+        "cal_f1_alpha05_mean": 0.2446,
+        "latency_us_win": 4.31
+      },
+      "IsolationForest": {
+        "pr_auc_mean": 0.2797,
+        "pr_auc_std": 0.0072,
+        "roc_auc_mean": 0.6877,
+        "cal_f1_alpha05_mean": 0.12,
+        "latency_us_win": 12.89
+      }
+    },
+    "combined_severe": {
+      "AxiorethKalmanEIV": {
+        "pr_auc_mean": 0.7736,
+        "pr_auc_std": 0.0041,
+        "roc_auc_mean": 0.9443,
+        "cal_f1_alpha05_mean": 0.7121,
+        "latency_us_win": 15.64
+      },
+      "AxiorethPublicRobustResidual": {
+        "pr_auc_mean": 0.3505,
+        "pr_auc_std": 0.0122,
+        "roc_auc_mean": 0.8336,
+        "cal_f1_alpha05_mean": 0.3566,
+        "latency_us_win": 3.77
+      },
+      "OneClassSVM": {
+        "pr_auc_mean": 0.2762,
+        "pr_auc_std": 0.0093,
+        "roc_auc_mean": 0.7286,
+        "cal_f1_alpha05_mean": 0.2276,
+        "latency_us_win": 4.29
+      },
+      "IsolationForest": {
+        "pr_auc_mean": 0.2686,
+        "pr_auc_std": 0.0136,
+        "roc_auc_mean": 0.6816,
+        "cal_f1_alpha05_mean": 0.0714,
+        "latency_us_win": 12.92
+      }
+    }
+  }
+}
